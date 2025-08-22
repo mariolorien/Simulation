@@ -1,0 +1,11 @@
+
+In my simulation, although i can draw from a static distribution (WFH_preference=random.choice([0, 0.35, 0.75, 1])) (here we use a uniform disitrbution 
+from a discrete set of valuies were all of them have an equal probability ob being chosen)
+
+Check the plots, make sure that we know what they represent: specifucally the WFH satisfaction 
+Check the LookUp Worker function, it is not working correctly (need to add the cycle)
+Finally, check for the last time the main methods, and write down the economic logic for each one of them (constructor and economic logic)
+Once this is done, we can start running 10 x 100 baches with and wihtout WFH. 
+Once this is done, we can start running the sensitivity analysis for the WFH preference, WFH multiplier and other factors (like the price of wage)
+
+
